@@ -1,3 +1,4 @@
+# azure provider
 provider "azurerm" {
   features {}
 
@@ -8,6 +9,7 @@ data "azurerm_resource_group" "existing_rg" {
   name = var.resource_group_name
 }
 
+# storage account
 resource "azurerm_storage_account" "stac" {
   name                     = "stactfstate9842a"
   resource_group_name      = data.azurerm_resource_group.existing_rg.name
